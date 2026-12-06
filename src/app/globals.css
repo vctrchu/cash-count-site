@@ -1,40 +1,129 @@
 @import "tailwindcss";
 
 :root {
-  --background: #050505;
-  --foreground: #ffffff;
-  --surface: #121212;
-  --border: #2a2a2a;
-  --text-muted: #666666;
-  --text-subtle: rgba(255, 255, 255, 0.2);
-  --accent: #CDB38B;
-  --accent-subtle: rgba(205, 179, 139, 0.15);
+  --canvas: #121211;
+  --sunken: #0d0d0c;
+  --raised: #1b1b1a;
+  --edge: #2a2a28;
+  --edge-subtle: #212120;
+  --ink: #edece9;
+  --ink-2: #a8a7a2;
+  --ink-3: #8c8b86;
+  --accent: #4cb98a;
+  --on-accent: #0d0d0c;
+  --background: var(--canvas);
+  --foreground: var(--ink);
+  --surface: var(--raised);
+  --border: var(--edge);
+  --text-muted: var(--ink-2);
 }
 
 @theme inline {
+  --color-canvas: var(--canvas);
+  --color-sunken: var(--sunken);
+  --color-raised: var(--raised);
+  --color-edge: var(--edge);
+  --color-edge-subtle: var(--edge-subtle);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-surface: var(--surface);
   --color-border: var(--border);
   --color-muted: var(--text-muted);
-  --color-subtle: var(--text-subtle);
-  --color-accent: var(--accent);
-  --color-accent-subtle: var(--accent-subtle);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-geist-sans), sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+@theme {
+  --breakpoint-desktop: 1080px;
+}
+
+html {
+  color-scheme: dark;
+  background: var(--canvas);
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans);
+  background: var(--canvas);
+  color: var(--ink);
+  /* Reference the next/font variable on body. --font-sans on :root cannot see it. */
+  font-family: var(--font-geist-sans), sans-serif;
+  font-weight: 400;
 }
 
-.scrollbar-hide {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
+/* Crops follow the version C frames. Width and offset are percentages of the frame. */
+.shot {
+  position: absolute;
+  height: auto;
+  max-width: none;
+  width: var(--shot-w);
+  left: var(--shot-l);
+  top: var(--shot-t);
 }
 
-.scrollbar-hide::-webkit-scrollbar {
-  display: none;
+.shot-hero {
+  --shot-w: 114.346154%;
+  --shot-l: -7.346154%;
+  --shot-t: -35.100222%;
+}
+
+.shot-count {
+  --shot-w: 120.75%;
+  --shot-l: -10.0625%;
+  --shot-t: -177.16%;
+}
+
+.shot-history {
+  --shot-w: 120.75%;
+  --shot-l: -10.0625%;
+  --shot-t: -179.36%;
+}
+
+.shot-currencies {
+  --shot-w: 120.75%;
+  --shot-l: -10.0625%;
+  --shot-t: -116.52%;
+}
+
+.shot-export {
+  --shot-w: 120.75%;
+  --shot-l: -10.0625%;
+  --shot-t: -123.92%;
+}
+
+@media (min-width: 1080px) {
+  .shot-hero {
+    --shot-w: 114.222222%;
+    --shot-l: -7.25%;
+    --shot-t: -35.056361%;
+  }
+
+  .shot-count {
+    --shot-w: 120%;
+    --shot-l: -10%;
+    --shot-t: -177.739362%;
+  }
+
+  .shot-history {
+    --shot-w: 120%;
+    --shot-l: -10%;
+    --shot-t: -179.973404%;
+  }
+
+  .shot-currencies {
+    --shot-w: 120%;
+    --shot-l: -10%;
+    --shot-t: -116.941489%;
+  }
+
+  .shot-export {
+    --shot-w: 120%;
+    --shot-l: -10%;
+    --shot-t: -124.335106%;
+  }
 }

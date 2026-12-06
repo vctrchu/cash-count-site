@@ -11,9 +11,9 @@ export default function PrivacyPolicy() {
       <h1 className="mb-1 text-2xl font-bold">Privacy Policy</h1>
       <p className="mb-12 text-sm text-muted">Last updated: February 17, 2026</p>
 
-      <div className="space-y-10 text-sm leading-relaxed text-[#999]">
+      <div className="space-y-10 text-sm leading-relaxed text-ink-2">
         <section>
-          <h2 className="mb-3 text-base font-semibold text-white">1. Introduction</h2>
+          <h2 className="mb-3 text-base font-semibold text-ink">1. Introduction</h2>
           <p>
             Nota (&ldquo;the App&rdquo;) is committed to protecting your privacy. This Privacy
             Policy explains what information we collect, how we use it, and your rights regarding
@@ -22,23 +22,23 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="mb-3 text-base font-semibold text-white">2. Information We Collect</h2>
+          <h2 className="mb-3 text-base font-semibold text-ink">2. Information We Collect</h2>
           <p className="mb-3">
-            <strong className="text-white">Nota does not collect personal information.</strong>{" "}
+            <strong className="text-ink">Nota does not collect personal information.</strong>{" "}
             The App is designed with privacy in mind:
           </p>
           <ul className="list-none space-y-2 border-l-2 border-border pl-4">
-            <li><strong className="text-white">No account or login required.</strong> You can use the App without providing any personal information.</li>
-            <li><strong className="text-white">All data is stored locally.</strong> Your cash counting sessions and settings are stored entirely on your device and are not transmitted to any server.</li>
-            <li><strong className="text-white">No analytics or tracking.</strong> We do not use analytics SDKs or track your usage behavior.</li>
+            <li><strong className="text-ink">No account or login required.</strong> You can use the App without providing any personal information.</li>
+            <li><strong className="text-ink">All data is stored locally.</strong> Your cash counting sessions and settings are stored entirely on your device and are not transmitted to any server.</li>
+            <li><strong className="text-ink">No analytics or tracking.</strong> We do not use analytics SDKs or track your usage behavior.</li>
           </ul>
         </section>
 
         <section>
-          <h2 className="mb-3 text-base font-semibold text-white">3. Third-Party Services</h2>
+          <h2 className="mb-3 text-base font-semibold text-ink">3. Third-Party Services</h2>
           <p className="mb-4">The App uses the following third-party services:</p>
 
-          <h3 className="mb-2 text-sm font-semibold text-white">RevenueCat</h3>
+          <h3 className="mb-2 text-sm font-semibold text-ink">RevenueCat</h3>
           <p className="mb-3">
             We use{" "}
             <a href="https://www.revenuecat.com" className="text-accent underline underline-offset-2" target="_blank" rel="noopener noreferrer">
@@ -61,7 +61,7 @@ export default function PrivacyPolicy() {
             .
           </p>
 
-          <h3 className="mb-2 text-sm font-semibold text-white">Apple App Store</h3>
+          <h3 className="mb-2 text-sm font-semibold text-ink">Apple App Store</h3>
           <p>
             Purchases are processed by Apple. Apple&apos;s handling of your payment information is
             governed by{" "}
@@ -73,7 +73,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="mb-3 text-base font-semibold text-white">4. Data Storage and Security</h2>
+          <h2 className="mb-3 text-base font-semibold text-ink">4. Data Storage and Security</h2>
           <p className="mb-3">
             All app data (counting sessions, currency preferences, denomination settings) is stored
             locally on your device using secure on-device storage. We do not have access to this
@@ -83,7 +83,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="mb-3 text-base font-semibold text-white">5. Children&apos;s Privacy</h2>
+          <h2 className="mb-3 text-base font-semibold text-ink">5. Children&apos;s Privacy</h2>
           <p>
             The App does not knowingly collect information from children under the age of 13. The App
             does not require any personal information to function.
@@ -91,7 +91,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="mb-3 text-base font-semibold text-white">6. Changes to This Policy</h2>
+          <h2 className="mb-3 text-base font-semibold text-ink">6. Changes to This Policy</h2>
           <p>
             We may update this Privacy Policy from time to time. Continued use of the App after
             changes constitutes acceptance of the revised policy. We encourage you to review this
@@ -100,7 +100,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="mb-3 text-base font-semibold text-white">7. Contact</h2>
+          <h2 className="mb-3 text-base font-semibold text-ink">7. Contact</h2>
           <p>
             If you have questions about this Privacy Policy, please contact us through the feedback
             option in the App.
